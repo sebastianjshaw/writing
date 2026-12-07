@@ -17,9 +17,10 @@ images/favicon.svg     Favicon
 ## Adding a new story
 
 1. Copy an existing file in `stories/` as a template.
-2. Update `<title>`, the `meta`/`dek`/`byline` in `.story-header`, and the body copy inside `.story-body`. Add a `.content-note` line under the dek if the piece needs one.
-3. Add a matching card to `stories/index.html` and, if it should be featured, to the "Short fiction" section of `index.html`. Pick a two-color gradient for `--cg` on the card's `.cover` div.
-4. Update the "Next" / "Previous" links in `.story-footer` on the story pages either side of it.
+2. Update `<title>`, the `meta`/`dek`/`byline` in `.story-header`, and the body inside `.story-body`. Add a `.content-note` under the dek if needed.
+3. Add a card first in `stories/index.html`, with its own SVG cover (600x300 viewBox, unique ids).
+4. In `index.html`, move the new story into `.hero-feature`, put the previously featured story first in the grid, and drop the last card so the grid holds three.
+5. Update the "Next" / "Previous" links in `.story-footer` on the neighbouring story pages.
 
 ## Local dev
 

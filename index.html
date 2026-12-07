@@ -25,7 +25,8 @@
 <main>
 
   <section class="hero">
-    <div class="wrap">
+    <div class="wrap hero-split">
+      <div class="hero-copy">
       <p class="kicker">Short fiction</p>
       <h1>Small stories that didn't want to <em>wait</em> for a novel.</h1>
       <p class="lede">A shelf for flash fiction, one-offs, and stray ideas — the shorter work of Sebastian Shaw, alongside two longer serials still being written chapter by chapter.</p>
@@ -33,26 +34,16 @@
         <a href="stories/index.html" class="btn primary">Read the stories</a>
         <a href="about.html" class="btn">About the author</a>
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Short fiction</h2>
-        <a class="see-all" href="stories/index.html">View all stories &rarr;</a>
       </div>
-      <div class="story-grid">
-
-        <a class="story-card" href="stories/the-ash-road.html">
+      <a class="hero-feature" href="stories/the-ash-road.html">
           <div class="cover" style="--cg: linear-gradient(180deg, #2a2428, #9a6a45);">
             <svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
               <defs>
-                <filter id="ar-blur-b" x="-60%" y="-60%" width="220%" height="220%">
+                <filter id="ar-blur-h" x="-60%" y="-60%" width="220%" height="220%">
                   <feGaussianBlur stdDeviation="9"/>
                 </filter>
               </defs>
-              <g fill="#17151a" opacity="0.65" filter="url(#ar-blur-b)">
+              <g fill="#17151a" opacity="0.65" filter="url(#ar-blur-h)">
                 <ellipse cx="90" cy="70" rx="90" ry="30"/><ellipse cx="170" cy="105" rx="70" ry="26"/>
                 <ellipse cx="500" cy="60" rx="100" ry="28"/><ellipse cx="420" cy="92" rx="60" ry="20"/>
               </g>
@@ -63,17 +54,26 @@
                 <rect x="20" y="248" width="150" height="14"/>
               </g>
               <path d="M26,248 L34,236 L42,248 L50,236 L58,248 L66,236 L74,248 L82,236 L90,248 L98,236 L106,248 L114,236 L122,248 L130,236 L138,248" fill="none" stroke="#0f0d10" stroke-width="2.5"/>
-              <ellipse cx="110" cy="196" rx="16" ry="22" fill="#ff8a3d" opacity="0.85" filter="url(#ar-blur-b)"/>
+              <ellipse cx="110" cy="196" rx="16" ry="22" fill="#ff8a3d" opacity="0.85" filter="url(#ar-blur-h)"/>
               <g transform="translate(330 242) scale(0.85)"><circle cx="-18" cy="10" r="9" fill="#07080b"/><circle cx="20" cy="10" r="9" fill="#07080b"/><path d="M-30,6 L-20,-6 L16,-8 L30,2 L22,8 L-22,10 Z" fill="#8b96a8"/><circle cx="2" cy="-26" r="6" fill="#aab4c4"/><path d="M-8,-6 L-4,-22 L10,-22 L12,-8 Z" fill="#8b96a8"/><path d="M-3,-18 L-22,-24 M7,-18 L26,-26" stroke="#8b96a8" stroke-width="4" stroke-linecap="round"/><path d="M-22,-24 L-32,-30 M-22,-24 L-33,-24 M-22,-24 L-30,-18 M26,-26 L36,-33 M26,-26 L38,-26 M26,-26 L34,-19" stroke="#6fd3ff" stroke-width="2.2" stroke-linecap="round"/></g><g transform="translate(420 232) scale(0.7)"><circle cx="-18" cy="10" r="9" fill="#07080b"/><circle cx="20" cy="10" r="9" fill="#07080b"/><path d="M-30,6 L-20,-6 L16,-8 L30,2 L22,8 L-22,10 Z" fill="#8b96a8"/><circle cx="2" cy="-26" r="6" fill="#aab4c4"/><path d="M-8,-6 L-4,-22 L10,-22 L12,-8 Z" fill="#8b96a8"/><path d="M-3,-18 L-22,-24 M7,-18 L26,-26" stroke="#8b96a8" stroke-width="4" stroke-linecap="round"/><path d="M-22,-24 L-32,-30 M-22,-24 L-33,-24 M-22,-24 L-30,-18 M26,-26 L36,-33 M26,-26 L38,-26 M26,-26 L34,-19" stroke="#6fd3ff" stroke-width="2.2" stroke-linecap="round"/></g><g transform="translate(255 256) scale(1.15)"><circle cx="-18" cy="10" r="9" fill="#07080b"/><circle cx="20" cy="10" r="9" fill="#07080b"/><path d="M-30,6 L-20,-6 L16,-8 L30,2 L22,8 L-22,10 Z" fill="#8b96a8"/><circle cx="2" cy="-26" r="6" fill="#aab4c4"/><path d="M-8,-6 L-4,-22 L10,-22 L12,-8 Z" fill="#8b96a8"/><path d="M-3,-18 L-22,-24 M7,-18 L26,-26" stroke="#8b96a8" stroke-width="4" stroke-linecap="round"/><path d="M-22,-24 L-32,-30 M-22,-24 L-33,-24 M-22,-24 L-30,-18 M26,-26 L36,-33 M26,-26 L38,-26 M26,-26 L34,-19" stroke="#6fd3ff" stroke-width="2.2" stroke-linecap="round"/></g>
             </svg>
           </div>
-          <div class="body">
-            <div class="meta"><span>Fan fiction</span><span>&middot;</span><span>Short story</span></div>
-            <h3>The Ash Road</h3>
-            <p class="excerpt">Eleven Cadians are left at a fuel depot, the greenskins are in no hurry, and then a horn sounds from the north.</p>
-            <p class="read-time">3 min read</p>
-          </div>
-        </a>
+          <span class="caption">
+            <span class="label">Newest story</span>
+            <span class="title">The Ash Road</span>
+            <span class="facts">Fan fiction &middot; 3 min read</span>
+          </span>
+      </a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Short fiction</h2>
+        <a class="see-all" href="stories/index.html">View all stories &rarr;</a>
+      </div>
+      <div class="story-grid">
 
         <a class="story-card" href="stories/front-page.html">
           <div class="cover" style="--cg: linear-gradient(180deg, #15355f, #5b4a5e);">
@@ -175,6 +175,51 @@
           </div>
         </a>
 
+        <a class="story-card" href="stories/merlin-thursday.html">
+          <div class="cover" style="--cg: linear-gradient(170deg, #34456b, #c9b66f);">
+            <svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+              <defs>
+                <linearGradient id="mw-sea-b" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#2e6fd6" stop-opacity="0.55"/>
+                  <stop offset="100%" stop-color="#2e6fd6" stop-opacity="0"/>
+                </linearGradient>
+                <filter id="mw-blur-b" x="-20%" y="-60%" width="140%" height="220%">
+                  <feGaussianBlur stdDeviation="4"/>
+                </filter>
+              </defs>
+              <rect x="0" y="0" width="170" height="300" fill="url(#mw-sea-b)"/>
+              <g fill="none" stroke-linecap="round" filter="url(#mw-blur-b)" opacity="0.9">
+                <path d="M20,214 C120,170 220,206 330,172 C430,140 500,170 590,128" stroke="#f5c242" stroke-width="8"/>
+                <path d="M40,238 C150,198 215,250 305,214 C385,184 435,230 530,196" stroke="#ff7a1a" stroke-width="10"/>
+                <path d="M60,252 C180,228 250,264 365,238 C450,218 510,244 580,226" stroke="#c2562b" stroke-width="7"/>
+                <path d="M10,266 C130,254 260,278 400,260 C490,250 550,264 600,252" stroke="#7b4fb3" stroke-width="8"/>
+              </g>
+              <circle cx="528" cy="244" r="12" fill="#ffd21a" filter="url(#mw-blur-b)"/>
+              <rect x="522" y="96" width="6" height="170" fill="#11151f"/>
+              <rect x="510" y="90" width="30" height="8" rx="3" fill="#11151f"/>
+              <path d="M0,268 L600,262 L600,300 L0,300 Z" fill="#10141f"/>
+              <path d="M196,196 Q158,178 168,142" fill="none" stroke="#121722" stroke-width="9" stroke-linecap="round"/>
+              <ellipse cx="252" cy="206" rx="64" ry="32" fill="#121722"/>
+              <path d="M292,196 Q318,196 334,214 L336,236 Q312,232 290,226 Z" fill="#121722"/>
+              <ellipse cx="340" cy="224" rx="25" ry="19" fill="#121722"/>
+              <path d="M318,236 Q338,268 360,240 Z" fill="#1c2432"/>
+              <path d="M326,206 Q308,214 312,242 Q328,236 332,214 Z" fill="#0a0d14"/>
+              <circle cx="360" cy="232" r="4.5" fill="#05070a"/>
+              <g fill="#121722">
+                <rect x="204" y="226" width="12" height="40" rx="5"/><rect x="226" y="228" width="11" height="38" rx="5"/>
+                <rect x="284" y="230" width="11" height="36" rx="5"/><rect x="304" y="232" width="11" height="34" rx="5"/>
+              </g>
+              <g fill="#ffd9a0" opacity="0.8"><circle cx="376" cy="238" r="1.8"/><circle cx="392" cy="232" r="1.4"/><circle cx="406" cy="236" r="1.6"/></g>
+            </svg>
+          </div>
+          <div class="body">
+            <div class="meta"><span>Literary fiction</span><span>&middot;</span><span>Short story</span></div>
+            <h3>Merlin, Thursday</h3>
+            <p class="excerpt">A day in the life of a large, clumsy dog, told through his nose.</p>
+            <p class="read-time">9 min read</p>
+          </div>
+        </a>
+
       </div>
     </div>
   </section>
@@ -187,13 +232,13 @@
       <p class="section-note">Two serials in progress, each hosted on its own site and updated with new chapters over time.</p>
       <div class="novels-grid">
         <a class="novel-card vanguard" href="https://superman-vanguard.vercel.app/" target="_blank" rel="noopener">
-          <span class="tag">Serial &middot; Ongoing</span>
+          <span class="tag">Serial &middot; ongoing</span>
           <h3>Superman: Vanguard</h3>
           <p>A reimagined journey of the Man of Steel, told chapter by chapter.</p>
           <span class="go">Read the serial <span class="arrow">&rarr;</span></span>
         </a>
         <a class="novel-card warden" href="https://wardenofsystems.netlify.app/" target="_blank" rel="noopener">
-          <span class="tag">Serial &middot; Ongoing</span>
+          <span class="tag">Serial &middot; ongoing</span>
           <h3>Warden of Systems</h3>
           <p>An epic fantasy serial about the systems that hold a world together — and what happens when they fail.</p>
           <span class="go">Read the serial <span class="arrow">&rarr;</span></span>
