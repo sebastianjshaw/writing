@@ -18,7 +18,7 @@ images/favicon.svg     Favicon
 
 1. Copy an existing file in `stories/` as a template.
 2. Update `<title>`, the `meta`/`dek`/`byline` in `.story-header`, and the body inside `.story-body`. Add a `.content-note` under the dek if needed.
-3. Add a card first in `stories/index.html`, with its own SVG cover (600x300 viewBox, unique ids).
+3. Add a card first in `stories/index.html`. Cover: `images/stories/<slug>.webp` (1200px wide, 3:2), or an inline SVG until the art exists.
 4. In `index.html`, move the new story into `.hero-feature`, put the previously featured story first in the grid, and drop the last card so the grid holds three.
 5. Update the "Next" / "Previous" links in `.story-footer` on the neighbouring story pages.
 
